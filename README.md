@@ -123,7 +123,6 @@ Most of my work involves grounding models in real data, giving them tools, and k
 Open to conversations about AI architecture, agentic systems, and interesting engineering problems.
 
 <p>
-  <a href="mailto:awindsr@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/awindsr/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://twitter.com/Awindsr"><b>X</b></a>
 </p>
