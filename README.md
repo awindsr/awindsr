@@ -12,9 +12,6 @@
   <a href="https://twitter.com/Awindsr">
     <img src="https://img.shields.io/badge/X-0A0A0A?style=flat-square&logo=x&logoColor=white" alt="X"/>
   </a>
-  <a href="mailto:awindsr@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
 </p>
 
 <p align="center">
